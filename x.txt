@@ -1,0 +1,11 @@
+ Consider the alphabet ABCDEFGH, with bit lengths 
+ 
+
+A    3, 010
+B    3, 011
+C    3, 100
+D    3, 101
+E    3, 110
+F    2, 00
+G    4, 1110
+H    4, 1111
